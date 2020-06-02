@@ -21,5 +21,5 @@ durante o AceleraDev, portanto tem alguns requisitos solicitados:
 * A API deve ser segura, permitindo acesso apenas com um token de autenticação válido;
 
 ### Definições do sistema
-![Captura de tela de 2020-05-11 23-12-36](https://user-images.githubusercontent.com/45111422/81630820-f1f9f580-93dc-11ea-98ad-a4510d5eead6.png)
+![UserCase](https://github.com/codenation-dev/squad-2-ad-java-contaazul-1/blob/master/doc/UserCase.JPG)
 
